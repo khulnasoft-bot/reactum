@@ -101,7 +101,7 @@ async function generateOgImage({ title, slug, description, logo }) {
       <div class="wrapper">
         <div class="top">
           <img class="logo" src="data:image/svg+xml;base64,${logo}" />
-          <div class="install"><span>></span> npm i reactum</div>
+          <div class="install"><span>></span> pnpm add reactum</div>
         </div>
         <div class="bottom">
           <div class="title">${title}</div>

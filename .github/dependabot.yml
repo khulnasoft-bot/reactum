@@ -1,9 +1,40 @@
 version: 2
 updates:
   # GitHub Actions
-  # Node.js / TypeScript dependencies
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+      day: monday
+      time: "06:00"
+      timezone: Asia/Dhaka
+    open-pull-requests-limit: 10
+    labels:
+      - dependencies
+      - github-actions
+    commit-message:
+      prefix: "⬆"
+      include: scope
+
+  # Node.js / pnpm dependencies (root package)
   - package-ecosystem: npm
     directory: /
+    schedule:
+      interval: monthly
+      day: monday
+      time: "06:00"
+      timezone: Asia/Dhaka
+    open-pull-requests-limit: 15
+    labels:
+      - dependencies
+      - npm
+    commit-message:
+      prefix: "⬆"
+      include: scope
+
+  # Node.js / pnpm dependencies (docs site)
+  - package-ecosystem: npm
+    directory: /hooks.khulnasoft.com
     schedule:
       interval: monthly
       day: monday
