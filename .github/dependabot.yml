@@ -1,16 +1,18 @@
 version: 2
 updates:
   # GitHub Actions
-  - package-ecosystem: "github-actions"
-    directory: "/"
+  # Node.js / TypeScript dependencies
+  - package-ecosystem: npm
+    directory: /
     schedule:
-      interval: "daily"
+      interval: monthly
+      day: monday
+      time: "06:00"
+      timezone: Asia/Dhaka
+    open-pull-requests-limit: 15
+    labels:
+      - dependencies
+      - npm
     commit-message:
-      prefix: ⬆
-  # Python
-  - package-ecosystem: "npm"
-    directory: "/"
-    schedule:
-      interval: "monthly"
-    commit-message:
-      prefix: ⬆
+      prefix: "⬆"
+      include: scope
