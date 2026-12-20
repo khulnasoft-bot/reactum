@@ -21,13 +21,13 @@
 ### Standard
 
 ```bash
-npm i reactum
+pnpm add reactum
 ```
 
 ### Experimental
 
 ```bash
-npm i reactum@experimental react@experimental react-dom@experimental
+pnpm add reactum@experimental react@experimental react-dom@experimental
 ```
 
 ---
@@ -143,9 +143,9 @@ We welcome all contributions – big or small.
 
 ```bash
 git clone https://github.com/khulnasoft/reactum.git
-cd reactum
-npm install
-npm run dev
+cd reactum/hooks.khulnasoft.com
+pnpm install
+pnpm run dev
 ```
 
 ---

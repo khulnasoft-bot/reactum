@@ -30,8 +30,8 @@ const { Content } = await hook.render();
 const { name, tagline, experimental } = hook.data;
 const ogImage = new URL(`/meta/${name.toLowerCase()}.png`, Astro.url);
 const installSnippet = experimental
-  ? `npm i reactum@experimental react@experimental react-dom@experimental`
-  : `npm i reactum`;
+  ? `pnpm add reactum@experimental react@experimental react-dom@experimental`
+  : `pnpm add reactum`;
 
 const hooks = await getCollection("hooks").then((hooks) => {
   return hooks.filter((h) => {
